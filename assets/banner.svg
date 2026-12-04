@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ghazia Hassan, Software Engineer, Python and AI">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Ghazia Hassan, Software Engineer, Python and AI">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0B0F1A"/>
@@ -19,12 +19,12 @@
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#1F2937" stroke-width="1" opacity="0.55"/>
     </pattern>
-    <clipPath id="card"><rect width="1200" height="320" rx="20"/></clipPath>
+    <clipPath id="card"><rect width="1200" height="400" rx="20"/></clipPath>
     <style>
-      .name { font: 700 60px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F8FAFC; letter-spacing: -1px; }
-      .role { font: 500 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #CBD5E1; }
-      .tags { font: 500 16px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #94A3B8; }
-      .code { font: 500 17px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #22D3EE; }
+      .name { font: 700 82px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F8FAFC; letter-spacing: -1px; }
+      .role { font: 500 31px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #CBD5E1; }
+      .tags { font: 500 20px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #94A3B8; }
+      .code { font: 500 21px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #22D3EE; }
       .fade1 { opacity: 0; animation: fadeUp 0.9s ease-out 0.1s forwards; }
       .fade2 { opacity: 0; animation: fadeUp 0.9s ease-out 0.35s forwards; }
       .fade3 { opacity: 0; animation: fadeUp 0.9s ease-out 0.6s forwards; }
@@ -48,20 +48,20 @@
   </defs>
 
   <g clip-path="url(#card)">
-    <rect width="1200" height="320" fill="url(#bg)"/>
-    <rect width="1200" height="320" fill="url(#grid)"/>
-    <circle class="drift1" cx="980" cy="70" r="230" fill="url(#orbV)"/>
-    <circle class="drift2" cx="760" cy="300" r="200" fill="url(#orbC)"/>
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#grid)"/>
+    <circle class="drift1" cx="980" cy="90" r="280" fill="url(#orbV)"/>
+    <circle class="drift2" cx="740" cy="380" r="240" fill="url(#orbC)"/>
 
     <!-- Text -->
-    <text class="code fade1" x="80" y="92">&lt;software-engineer /&gt;</text>
-    <text class="name fade2" x="78" y="160">Ghazia Hassan</text>
-    <rect class="bar" x="80" y="180" width="140" height="4" rx="2" fill="url(#accent)"/>
-    <text class="role fade3" x="80" y="226">Software Engineer · Python &amp; AI</text>
-    <text class="tags fade4" x="80" y="262">Django · FastAPI · LLM Apps · RAG<tspan class="caret" fill="#22D3EE"> _</tspan></text>
+    <text class="code fade1" x="80" y="112">&lt;software-engineer /&gt;</text>
+    <text class="name fade2" x="76" y="200">Ghazia Hassan</text>
+    <rect class="bar" x="80" y="228" width="300" height="7" rx="3.5" fill="url(#accent)"/>
+    <text class="role fade3" x="80" y="290">Software Engineer · Python &amp; AI</text>
+    <text class="tags fade4" x="80" y="338">Django · FastAPI · LLM Apps · RAG<tspan class="caret" fill="#22D3EE"> _</tspan></text>
 
     <!-- Neural network motif -->
-    <g transform="translate(830 60)">
+    <g transform="translate(790 62) scale(1.25)">
       <g class="edge">
         <line x1="0" y1="40" x2="130" y2="10"/><line x1="0" y1="40" x2="130" y2="80"/><line x1="0" y1="40" x2="130" y2="150"/><line x1="0" y1="40" x2="130" y2="220"/>
         <line x1="0" y1="120" x2="130" y2="10"/><line x1="0" y1="120" x2="130" y2="80"/><line x1="0" y1="120" x2="130" y2="150"/><line x1="0" y1="120" x2="130" y2="220"/>
@@ -87,5 +87,5 @@
       <circle class="node nc pulse d3" cx="260" cy="160" r="13"/>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="319" rx="20" fill="none" stroke="#1F2937"/>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="20" fill="none" stroke="#1F2937"/>
 </svg>
