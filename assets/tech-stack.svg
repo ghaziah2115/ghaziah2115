@@ -1,169 +1,169 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="416" viewBox="0 0 1200 416" role="img" aria-label="Tech stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="814" viewBox="0 0 1200 814" role="img" aria-label="Tech stack">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0B0F1A"/><stop offset="100%" stop-color="#111827"/></linearGradient>
     <style>
-      .h { font: 700 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F8FAFC; }
-      .n { font: 500 12px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #94A3B8; }
-      .ico { font: 700 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-      .c { font: 500 14px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #E2E8F0; }
+      .h { font: 700 26px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F8FAFC; }
+      .n { font: 500 16px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #94A3B8; }
+      .ico { font: 700 17px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .c { font: 500 19px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #E2E8F0; }
       .card { opacity: 0; animation: rise 0.8s ease-out forwards; }
       @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
       .edge { animation: edge 4s ease-in-out infinite; }
-      @keyframes edge { 0%, 100% { stroke-opacity: 0.18; } 50% { stroke-opacity: 0.75; } }
+      @keyframes edge { 0%, 100% { stroke-opacity: 0.2; } 50% { stroke-opacity: 0.8; } }
       .dot { animation: dot 1.8s ease-in-out infinite; }
       @keyframes dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
     </style>
   </defs>
-  <rect width="1200" height="416" rx="18" fill="url(#bg)"/>
-  <rect x="0.5" y="0.5" width="1199" height="415" rx="18" fill="none" stroke="#1F2937"/>
+  <rect width="1200" height="814" rx="20" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="813" rx="20" fill="none" stroke="#1F2937"/>
   <g class="card" style="animation-delay:0.00s">
-  <linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A78BFA" stop-opacity="0.16"/><stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/></linearGradient>
-  <rect x="28" y="28" width="274" height="190" rx="14" fill="#0F1422"/>
-  <rect x="28" y="28" width="274" height="58" rx="14" fill="url(#g0)"/>
-  <line x1="42" y1="86" x2="288" y2="86" stroke="#A78BFA" stroke-opacity="0.25"/>
-  <rect class="edge" style="animation-delay:0.0s" x="28.8" y="28.75" width="272.5" height="188.5" rx="14" fill="none" stroke="#A78BFA" stroke-width="1.5"/>
-  <rect x="42" y="41" width="34" height="32" rx="9" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.55"/>
-  <text x="59" y="62" text-anchor="middle" class="ico" fill="#A78BFA">&lt;/&gt;</text>
-  <text x="86" y="63" class="h">Languages</text>
-  <circle class="dot" style="animation-delay:0.0s" cx="280" cy="57" r="4" fill="#A78BFA"/>
-  <text x="268" y="62" text-anchor="end" class="n">5 tools</text>
-  <rect x="44" y="100" width="74" height="28" rx="8" fill="#A78BFA" fill-opacity="0.09" stroke="#A78BFA" stroke-opacity="0.35"/>
-  <text x="81" y="119" text-anchor="middle" class="c">Python</text>
-  <rect x="126" y="100" width="108" height="28" rx="8" fill="#A78BFA" fill-opacity="0.09" stroke="#A78BFA" stroke-opacity="0.35"/>
-  <text x="180" y="119" text-anchor="middle" class="c">JavaScript</text>
-  <rect x="44" y="136" width="49" height="28" rx="8" fill="#A78BFA" fill-opacity="0.09" stroke="#A78BFA" stroke-opacity="0.35"/>
-  <text x="69" y="155" text-anchor="middle" class="c">SQL</text>
-  <rect x="101" y="136" width="58" height="28" rx="8" fill="#A78BFA" fill-opacity="0.09" stroke="#A78BFA" stroke-opacity="0.35"/>
-  <text x="130" y="155" text-anchor="middle" class="c">HTML</text>
-  <rect x="167" y="136" width="49" height="28" rx="8" fill="#A78BFA" fill-opacity="0.09" stroke="#A78BFA" stroke-opacity="0.35"/>
-  <text x="191" y="155" text-anchor="middle" class="c">CSS</text>
+  <linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A78BFA" stop-opacity="0.18"/><stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/></linearGradient>
+  <rect x="28" y="28" width="562" height="162" rx="18" fill="#0F1422"/>
+  <rect x="28" y="28" width="562" height="76" rx="18" fill="url(#g0)"/>
+  <line x1="48" y1="104" x2="570" y2="104" stroke="#A78BFA" stroke-opacity="0.28"/>
+  <rect class="edge" style="animation-delay:0.0s" x="29.0" y="29" width="560.0" height="160" rx="18" fill="none" stroke="#A78BFA" stroke-width="2"/>
+  <rect x="50" y="45" width="46" height="42" rx="12" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.6"/>
+  <text x="73" y="72" text-anchor="middle" class="ico" fill="#A78BFA">&lt;/&gt;</text>
+  <text x="112" y="75" class="h">Languages</text>
+  <circle class="dot" style="animation-delay:0.0s" cx="560" cy="66" r="6" fill="#A78BFA"/>
+  <text x="544" y="72" text-anchor="end" class="n">5 tools</text>
+  <rect x="52" y="126" width="102" height="40" rx="10" fill="#A78BFA" fill-opacity="0.1" stroke="#A78BFA" stroke-opacity="0.4"/>
+  <text x="103" y="153" text-anchor="middle" class="c">Python</text>
+  <rect x="164" y="126" width="148" height="40" rx="10" fill="#A78BFA" fill-opacity="0.1" stroke="#A78BFA" stroke-opacity="0.4"/>
+  <text x="238" y="153" text-anchor="middle" class="c">JavaScript</text>
+  <rect x="322" y="126" width="67" height="40" rx="10" fill="#A78BFA" fill-opacity="0.1" stroke="#A78BFA" stroke-opacity="0.4"/>
+  <text x="355" y="153" text-anchor="middle" class="c">SQL</text>
+  <rect x="398" y="126" width="78" height="40" rx="10" fill="#A78BFA" fill-opacity="0.1" stroke="#A78BFA" stroke-opacity="0.4"/>
+  <text x="438" y="153" text-anchor="middle" class="c">HTML</text>
+  <rect x="487" y="126" width="67" height="40" rx="10" fill="#A78BFA" fill-opacity="0.1" stroke="#A78BFA" stroke-opacity="0.4"/>
+  <text x="520" y="153" text-anchor="middle" class="c">CSS</text>
   </g>
   <g class="card" style="animation-delay:0.12s">
-  <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16"/><stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
-  <rect x="318" y="28" width="274" height="190" rx="14" fill="#0F1422"/>
-  <rect x="318" y="28" width="274" height="58" rx="14" fill="url(#g1)"/>
-  <line x1="332" y1="86" x2="578" y2="86" stroke="#22D3EE" stroke-opacity="0.25"/>
-  <rect class="edge" style="animation-delay:0.4s" x="318.8" y="28.75" width="272.5" height="188.5" rx="14" fill="none" stroke="#22D3EE" stroke-width="1.5"/>
-  <rect x="332" y="41" width="34" height="32" rx="9" fill="#22D3EE" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.55"/>
-  <text x="349" y="62" text-anchor="middle" class="ico" fill="#22D3EE">{ }</text>
-  <text x="376" y="63" class="h">Backend</text>
-  <circle class="dot" style="animation-delay:0.3s" cx="570" cy="57" r="4" fill="#22D3EE"/>
-  <text x="558" y="62" text-anchor="end" class="n">5 tools</text>
-  <rect x="334" y="100" width="74" height="28" rx="8" fill="#22D3EE" fill-opacity="0.09" stroke="#22D3EE" stroke-opacity="0.35"/>
-  <text x="371" y="119" text-anchor="middle" class="c">Django</text>
-  <rect x="416" y="100" width="49" height="28" rx="8" fill="#22D3EE" fill-opacity="0.09" stroke="#22D3EE" stroke-opacity="0.35"/>
-  <text x="441" y="119" text-anchor="middle" class="c">DRF</text>
-  <rect x="474" y="100" width="83" height="28" rx="8" fill="#22D3EE" fill-opacity="0.09" stroke="#22D3EE" stroke-opacity="0.35"/>
-  <text x="515" y="119" text-anchor="middle" class="c">FastAPI</text>
-  <rect x="334" y="136" width="66" height="28" rx="8" fill="#22D3EE" fill-opacity="0.09" stroke="#22D3EE" stroke-opacity="0.35"/>
-  <text x="367" y="155" text-anchor="middle" class="c">Flask</text>
-  <rect x="408" y="136" width="74" height="28" rx="8" fill="#22D3EE" fill-opacity="0.09" stroke="#22D3EE" stroke-opacity="0.35"/>
-  <text x="445" y="155" text-anchor="middle" class="c">Celery</text>
+  <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18"/><stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+  <rect x="610" y="28" width="562" height="162" rx="18" fill="#0F1422"/>
+  <rect x="610" y="28" width="562" height="76" rx="18" fill="url(#g1)"/>
+  <line x1="630" y1="104" x2="1152" y2="104" stroke="#22D3EE" stroke-opacity="0.28"/>
+  <rect class="edge" style="animation-delay:0.4s" x="611.0" y="29" width="560.0" height="160" rx="18" fill="none" stroke="#22D3EE" stroke-width="2"/>
+  <rect x="632" y="45" width="46" height="42" rx="12" fill="#22D3EE" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.6"/>
+  <text x="655" y="72" text-anchor="middle" class="ico" fill="#22D3EE">{ }</text>
+  <text x="694" y="75" class="h">Backend</text>
+  <circle class="dot" style="animation-delay:0.3s" cx="1142" cy="66" r="6" fill="#22D3EE"/>
+  <text x="1126" y="72" text-anchor="end" class="n">5 tools</text>
+  <rect x="634" y="126" width="102" height="40" rx="10" fill="#22D3EE" fill-opacity="0.1" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <text x="685" y="153" text-anchor="middle" class="c">Django</text>
+  <rect x="746" y="126" width="67" height="40" rx="10" fill="#22D3EE" fill-opacity="0.1" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <text x="779" y="153" text-anchor="middle" class="c">DRF</text>
+  <rect x="822" y="126" width="113" height="40" rx="10" fill="#22D3EE" fill-opacity="0.1" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <text x="879" y="153" text-anchor="middle" class="c">FastAPI</text>
+  <rect x="946" y="126" width="90" height="40" rx="10" fill="#22D3EE" fill-opacity="0.1" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <text x="991" y="153" text-anchor="middle" class="c">Flask</text>
+  <rect x="1046" y="126" width="102" height="40" rx="10" fill="#22D3EE" fill-opacity="0.1" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <text x="1096" y="153" text-anchor="middle" class="c">Celery</text>
   </g>
   <g class="card" style="animation-delay:0.24s">
-  <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F472B6" stop-opacity="0.16"/><stop offset="100%" stop-color="#F472B6" stop-opacity="0"/></linearGradient>
-  <rect x="608" y="28" width="274" height="190" rx="14" fill="#0F1422"/>
-  <rect x="608" y="28" width="274" height="58" rx="14" fill="url(#g2)"/>
-  <line x1="622" y1="86" x2="868" y2="86" stroke="#F472B6" stroke-opacity="0.25"/>
-  <rect class="edge" style="animation-delay:0.8s" x="608.8" y="28.75" width="272.5" height="188.5" rx="14" fill="none" stroke="#F472B6" stroke-width="1.5"/>
-  <rect x="622" y="41" width="34" height="32" rx="9" fill="#F472B6" fill-opacity="0.16" stroke="#F472B6" stroke-opacity="0.55"/>
-  <text x="639" y="62" text-anchor="middle" class="ico" fill="#F472B6">UI</text>
-  <text x="666" y="63" class="h">Frontend</text>
-  <circle class="dot" style="animation-delay:0.6s" cx="860" cy="57" r="4" fill="#F472B6"/>
-  <text x="848" y="62" text-anchor="end" class="n">5 tools</text>
-  <rect x="624" y="100" width="66" height="28" rx="8" fill="#F472B6" fill-opacity="0.09" stroke="#F472B6" stroke-opacity="0.35"/>
-  <text x="657" y="119" text-anchor="middle" class="c">React</text>
-  <rect x="698" y="100" width="58" height="28" rx="8" fill="#F472B6" fill-opacity="0.09" stroke="#F472B6" stroke-opacity="0.35"/>
-  <text x="727" y="119" text-anchor="middle" class="c">HTMX</text>
-  <rect x="764" y="100" width="100" height="28" rx="8" fill="#F472B6" fill-opacity="0.09" stroke="#F472B6" stroke-opacity="0.35"/>
-  <text x="813" y="119" text-anchor="middle" class="c">Alpine.js</text>
-  <rect x="624" y="136" width="91" height="28" rx="8" fill="#F472B6" fill-opacity="0.09" stroke="#F472B6" stroke-opacity="0.35"/>
-  <text x="670" y="155" text-anchor="middle" class="c">Tailwind</text>
-  <rect x="723" y="136" width="100" height="28" rx="8" fill="#F472B6" fill-opacity="0.09" stroke="#F472B6" stroke-opacity="0.35"/>
-  <text x="773" y="155" text-anchor="middle" class="c">Bootstrap</text>
+  <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F472B6" stop-opacity="0.18"/><stop offset="100%" stop-color="#F472B6" stop-opacity="0"/></linearGradient>
+  <rect x="28" y="210" width="562" height="212" rx="18" fill="#0F1422"/>
+  <rect x="28" y="210" width="562" height="76" rx="18" fill="url(#g2)"/>
+  <line x1="48" y1="286" x2="570" y2="286" stroke="#F472B6" stroke-opacity="0.28"/>
+  <rect class="edge" style="animation-delay:0.8s" x="29.0" y="211" width="560.0" height="210" rx="18" fill="none" stroke="#F472B6" stroke-width="2"/>
+  <rect x="50" y="227" width="46" height="42" rx="12" fill="#F472B6" fill-opacity="0.16" stroke="#F472B6" stroke-opacity="0.6"/>
+  <text x="73" y="254" text-anchor="middle" class="ico" fill="#F472B6">UI</text>
+  <text x="112" y="257" class="h">Frontend</text>
+  <circle class="dot" style="animation-delay:0.6s" cx="560" cy="248" r="6" fill="#F472B6"/>
+  <text x="544" y="254" text-anchor="end" class="n">5 tools</text>
+  <rect x="52" y="308" width="90" height="40" rx="10" fill="#F472B6" fill-opacity="0.1" stroke="#F472B6" stroke-opacity="0.4"/>
+  <text x="97" y="335" text-anchor="middle" class="c">React</text>
+  <rect x="152" y="308" width="78" height="40" rx="10" fill="#F472B6" fill-opacity="0.1" stroke="#F472B6" stroke-opacity="0.4"/>
+  <text x="191" y="335" text-anchor="middle" class="c">HTMX</text>
+  <rect x="240" y="308" width="136" height="40" rx="10" fill="#F472B6" fill-opacity="0.1" stroke="#F472B6" stroke-opacity="0.4"/>
+  <text x="309" y="335" text-anchor="middle" class="c">Alpine.js</text>
+  <rect x="387" y="308" width="125" height="40" rx="10" fill="#F472B6" fill-opacity="0.1" stroke="#F472B6" stroke-opacity="0.4"/>
+  <text x="449" y="335" text-anchor="middle" class="c">Tailwind</text>
+  <rect x="52" y="358" width="136" height="40" rx="10" fill="#F472B6" fill-opacity="0.1" stroke="#F472B6" stroke-opacity="0.4"/>
+  <text x="120" y="385" text-anchor="middle" class="c">Bootstrap</text>
   </g>
   <g class="card" style="animation-delay:0.36s">
-  <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FBBF24" stop-opacity="0.16"/><stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/></linearGradient>
-  <rect x="898" y="28" width="274" height="190" rx="14" fill="#0F1422"/>
-  <rect x="898" y="28" width="274" height="58" rx="14" fill="url(#g3)"/>
-  <line x1="912" y1="86" x2="1158" y2="86" stroke="#FBBF24" stroke-opacity="0.25"/>
-  <rect class="edge" style="animation-delay:1.2s" x="898.8" y="28.75" width="272.5" height="188.5" rx="14" fill="none" stroke="#FBBF24" stroke-width="1.5"/>
-  <rect x="912" y="41" width="34" height="32" rx="9" fill="#FBBF24" fill-opacity="0.16" stroke="#FBBF24" stroke-opacity="0.55"/>
-  <text x="929" y="62" text-anchor="middle" class="ico" fill="#FBBF24">AI</text>
-  <text x="956" y="63" class="h">AI &amp; ML</text>
-  <circle class="dot" style="animation-delay:0.9s" cx="1150" cy="57" r="4" fill="#FBBF24"/>
-  <text x="1138" y="62" text-anchor="end" class="n">6 tools</text>
-  <rect x="914" y="100" width="108" height="28" rx="8" fill="#FBBF24" fill-opacity="0.09" stroke="#FBBF24" stroke-opacity="0.35"/>
-  <text x="968" y="119" text-anchor="middle" class="c">TensorFlow</text>
-  <rect x="1030" y="100" width="66" height="28" rx="8" fill="#FBBF24" fill-opacity="0.09" stroke="#FBBF24" stroke-opacity="0.35"/>
-  <text x="1063" y="119" text-anchor="middle" class="c">Keras</text>
-  <rect x="914" y="136" width="74" height="28" rx="8" fill="#FBBF24" fill-opacity="0.09" stroke="#FBBF24" stroke-opacity="0.35"/>
-  <text x="951" y="155" text-anchor="middle" class="c">Ollama</text>
-  <rect x="996" y="136" width="58" height="28" rx="8" fill="#FBBF24" fill-opacity="0.09" stroke="#FBBF24" stroke-opacity="0.35"/>
-  <text x="1025" y="155" text-anchor="middle" class="c">LLMs</text>
-  <rect x="1062" y="136" width="49" height="28" rx="8" fill="#FBBF24" fill-opacity="0.09" stroke="#FBBF24" stroke-opacity="0.35"/>
-  <text x="1087" y="155" text-anchor="middle" class="c">RAG</text>
-  <rect x="914" y="172" width="91" height="28" rx="8" fill="#FBBF24" fill-opacity="0.09" stroke="#FBBF24" stroke-opacity="0.35"/>
-  <text x="960" y="191" text-anchor="middle" class="c">ChromaDB</text>
+  <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FBBF24" stop-opacity="0.18"/><stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/></linearGradient>
+  <rect x="610" y="210" width="562" height="212" rx="18" fill="#0F1422"/>
+  <rect x="610" y="210" width="562" height="76" rx="18" fill="url(#g3)"/>
+  <line x1="630" y1="286" x2="1152" y2="286" stroke="#FBBF24" stroke-opacity="0.28"/>
+  <rect class="edge" style="animation-delay:1.2s" x="611.0" y="211" width="560.0" height="210" rx="18" fill="none" stroke="#FBBF24" stroke-width="2"/>
+  <rect x="632" y="227" width="46" height="42" rx="12" fill="#FBBF24" fill-opacity="0.16" stroke="#FBBF24" stroke-opacity="0.6"/>
+  <text x="655" y="254" text-anchor="middle" class="ico" fill="#FBBF24">AI</text>
+  <text x="694" y="257" class="h">AI &amp; ML</text>
+  <circle class="dot" style="animation-delay:0.9s" cx="1142" cy="248" r="6" fill="#FBBF24"/>
+  <text x="1126" y="254" text-anchor="end" class="n">6 tools</text>
+  <rect x="634" y="308" width="148" height="40" rx="10" fill="#FBBF24" fill-opacity="0.1" stroke="#FBBF24" stroke-opacity="0.4"/>
+  <text x="708" y="335" text-anchor="middle" class="c">TensorFlow</text>
+  <rect x="792" y="308" width="90" height="40" rx="10" fill="#FBBF24" fill-opacity="0.1" stroke="#FBBF24" stroke-opacity="0.4"/>
+  <text x="837" y="335" text-anchor="middle" class="c">Keras</text>
+  <rect x="892" y="308" width="102" height="40" rx="10" fill="#FBBF24" fill-opacity="0.1" stroke="#FBBF24" stroke-opacity="0.4"/>
+  <text x="943" y="335" text-anchor="middle" class="c">Ollama</text>
+  <rect x="1004" y="308" width="78" height="40" rx="10" fill="#FBBF24" fill-opacity="0.1" stroke="#FBBF24" stroke-opacity="0.4"/>
+  <text x="1043" y="335" text-anchor="middle" class="c">LLMs</text>
+  <rect x="634" y="358" width="67" height="40" rx="10" fill="#FBBF24" fill-opacity="0.1" stroke="#FBBF24" stroke-opacity="0.4"/>
+  <text x="667" y="385" text-anchor="middle" class="c">RAG</text>
+  <rect x="711" y="358" width="125" height="40" rx="10" fill="#FBBF24" fill-opacity="0.1" stroke="#FBBF24" stroke-opacity="0.4"/>
+  <text x="773" y="385" text-anchor="middle" class="c">ChromaDB</text>
   </g>
   <g class="card" style="animation-delay:0.48s">
-  <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#34D399" stop-opacity="0.16"/><stop offset="100%" stop-color="#34D399" stop-opacity="0"/></linearGradient>
-  <rect x="28" y="234" width="371" height="154" rx="14" fill="#0F1422"/>
-  <rect x="28" y="234" width="371" height="58" rx="14" fill="url(#g4)"/>
-  <line x1="42" y1="292" x2="385" y2="292" stroke="#34D399" stroke-opacity="0.25"/>
-  <rect class="edge" style="animation-delay:1.6s" x="28.8" y="234.75" width="369.2" height="152.5" rx="14" fill="none" stroke="#34D399" stroke-width="1.5"/>
-  <rect x="42" y="247" width="34" height="32" rx="9" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.55"/>
-  <text x="59" y="268" text-anchor="middle" class="ico" fill="#34D399">DB</text>
-  <text x="86" y="269" class="h">Databases</text>
-  <circle class="dot" style="animation-delay:1.2s" cx="377" cy="263" r="4" fill="#34D399"/>
-  <text x="365" y="268" text-anchor="end" class="n">3 tools</text>
-  <rect x="44" y="306" width="108" height="28" rx="8" fill="#34D399" fill-opacity="0.09" stroke="#34D399" stroke-opacity="0.35"/>
-  <text x="98" y="325" text-anchor="middle" class="c">PostgreSQL</text>
-  <rect x="160" y="306" width="66" height="28" rx="8" fill="#34D399" fill-opacity="0.09" stroke="#34D399" stroke-opacity="0.35"/>
-  <text x="193" y="325" text-anchor="middle" class="c">Redis</text>
-  <rect x="234" y="306" width="91" height="28" rx="8" fill="#34D399" fill-opacity="0.09" stroke="#34D399" stroke-opacity="0.35"/>
-  <text x="280" y="325" text-anchor="middle" class="c">Firebase</text>
+  <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#34D399" stop-opacity="0.18"/><stop offset="100%" stop-color="#34D399" stop-opacity="0"/></linearGradient>
+  <rect x="28" y="442" width="562" height="162" rx="18" fill="#0F1422"/>
+  <rect x="28" y="442" width="562" height="76" rx="18" fill="url(#g4)"/>
+  <line x1="48" y1="518" x2="570" y2="518" stroke="#34D399" stroke-opacity="0.28"/>
+  <rect class="edge" style="animation-delay:1.6s" x="29.0" y="443" width="560.0" height="160" rx="18" fill="none" stroke="#34D399" stroke-width="2"/>
+  <rect x="50" y="459" width="46" height="42" rx="12" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.6"/>
+  <text x="73" y="486" text-anchor="middle" class="ico" fill="#34D399">DB</text>
+  <text x="112" y="489" class="h">Databases</text>
+  <circle class="dot" style="animation-delay:1.2s" cx="560" cy="480" r="6" fill="#34D399"/>
+  <text x="544" y="486" text-anchor="end" class="n">3 tools</text>
+  <rect x="52" y="540" width="148" height="40" rx="10" fill="#34D399" fill-opacity="0.1" stroke="#34D399" stroke-opacity="0.4"/>
+  <text x="126" y="567" text-anchor="middle" class="c">PostgreSQL</text>
+  <rect x="210" y="540" width="90" height="40" rx="10" fill="#34D399" fill-opacity="0.1" stroke="#34D399" stroke-opacity="0.4"/>
+  <text x="255" y="567" text-anchor="middle" class="c">Redis</text>
+  <rect x="310" y="540" width="125" height="40" rx="10" fill="#34D399" fill-opacity="0.1" stroke="#34D399" stroke-opacity="0.4"/>
+  <text x="372" y="567" text-anchor="middle" class="c">Firebase</text>
   </g>
   <g class="card" style="animation-delay:0.60s">
-  <linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#60A5FA" stop-opacity="0.16"/><stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/></linearGradient>
-  <rect x="415" y="234" width="371" height="154" rx="14" fill="#0F1422"/>
-  <rect x="415" y="234" width="371" height="58" rx="14" fill="url(#g5)"/>
-  <line x1="429" y1="292" x2="771" y2="292" stroke="#60A5FA" stroke-opacity="0.25"/>
-  <rect class="edge" style="animation-delay:2.0s" x="415.4" y="234.75" width="369.2" height="152.5" rx="14" fill="none" stroke="#60A5FA" stroke-width="1.5"/>
-  <rect x="429" y="247" width="34" height="32" rx="9" fill="#60A5FA" fill-opacity="0.16" stroke="#60A5FA" stroke-opacity="0.55"/>
-  <text x="446" y="268" text-anchor="middle" class="ico" fill="#60A5FA">CI</text>
-  <text x="473" y="269" class="h">DevOps &amp; Tools</text>
-  <circle class="dot" style="animation-delay:1.5s" cx="763" cy="263" r="4" fill="#60A5FA"/>
-  <text x="751" y="268" text-anchor="end" class="n">4 tools</text>
-  <rect x="431" y="306" width="74" height="28" rx="8" fill="#60A5FA" fill-opacity="0.09" stroke="#60A5FA" stroke-opacity="0.35"/>
-  <text x="468" y="325" text-anchor="middle" class="c">Docker</text>
-  <rect x="513" y="306" width="66" height="28" rx="8" fill="#60A5FA" fill-opacity="0.09" stroke="#60A5FA" stroke-opacity="0.35"/>
-  <text x="546" y="325" text-anchor="middle" class="c">Linux</text>
-  <rect x="587" y="306" width="49" height="28" rx="8" fill="#60A5FA" fill-opacity="0.09" stroke="#60A5FA" stroke-opacity="0.35"/>
-  <text x="612" y="325" text-anchor="middle" class="c">Git</text>
-  <rect x="431" y="342" width="142" height="28" rx="8" fill="#60A5FA" fill-opacity="0.09" stroke="#60A5FA" stroke-opacity="0.35"/>
-  <text x="501" y="361" text-anchor="middle" class="c">GitHub Actions</text>
+  <linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#60A5FA" stop-opacity="0.18"/><stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/></linearGradient>
+  <rect x="610" y="442" width="562" height="162" rx="18" fill="#0F1422"/>
+  <rect x="610" y="442" width="562" height="76" rx="18" fill="url(#g5)"/>
+  <line x1="630" y1="518" x2="1152" y2="518" stroke="#60A5FA" stroke-opacity="0.28"/>
+  <rect class="edge" style="animation-delay:2.0s" x="611.0" y="443" width="560.0" height="160" rx="18" fill="none" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="632" y="459" width="46" height="42" rx="12" fill="#60A5FA" fill-opacity="0.16" stroke="#60A5FA" stroke-opacity="0.6"/>
+  <text x="655" y="486" text-anchor="middle" class="ico" fill="#60A5FA">CI</text>
+  <text x="694" y="489" class="h">DevOps &amp; Tools</text>
+  <circle class="dot" style="animation-delay:1.5s" cx="1142" cy="480" r="6" fill="#60A5FA"/>
+  <text x="1126" y="486" text-anchor="end" class="n">4 tools</text>
+  <rect x="634" y="540" width="102" height="40" rx="10" fill="#60A5FA" fill-opacity="0.1" stroke="#60A5FA" stroke-opacity="0.4"/>
+  <text x="685" y="567" text-anchor="middle" class="c">Docker</text>
+  <rect x="746" y="540" width="90" height="40" rx="10" fill="#60A5FA" fill-opacity="0.1" stroke="#60A5FA" stroke-opacity="0.4"/>
+  <text x="791" y="567" text-anchor="middle" class="c">Linux</text>
+  <rect x="846" y="540" width="67" height="40" rx="10" fill="#60A5FA" fill-opacity="0.1" stroke="#60A5FA" stroke-opacity="0.4"/>
+  <text x="879" y="567" text-anchor="middle" class="c">Git</text>
+  <rect x="922" y="540" width="194" height="40" rx="10" fill="#60A5FA" fill-opacity="0.1" stroke="#60A5FA" stroke-opacity="0.4"/>
+  <text x="1020" y="567" text-anchor="middle" class="c">GitHub Actions</text>
   </g>
   <g class="card" style="animation-delay:0.72s">
-  <linearGradient id="g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FB923C" stop-opacity="0.16"/><stop offset="100%" stop-color="#FB923C" stop-opacity="0"/></linearGradient>
-  <rect x="801" y="234" width="371" height="154" rx="14" fill="#0F1422"/>
-  <rect x="801" y="234" width="371" height="58" rx="14" fill="url(#g6)"/>
-  <line x1="815" y1="292" x2="1158" y2="292" stroke="#FB923C" stroke-opacity="0.25"/>
-  <rect class="edge" style="animation-delay:2.4s" x="802.1" y="234.75" width="369.2" height="152.5" rx="14" fill="none" stroke="#FB923C" stroke-width="1.5"/>
-  <rect x="815" y="247" width="34" height="32" rx="9" fill="#FB923C" fill-opacity="0.16" stroke="#FB923C" stroke-opacity="0.55"/>
-  <text x="832" y="268" text-anchor="middle" class="ico" fill="#FB923C">API</text>
-  <text x="859" y="269" class="h">APIs &amp; Integrations</text>
-  <circle class="dot" style="animation-delay:1.8s" cx="1150" cy="263" r="4" fill="#FB923C"/>
-  <text x="1138" y="268" text-anchor="end" class="n">5 tools</text>
-  <rect x="817" y="306" width="58" height="28" rx="8" fill="#FB923C" fill-opacity="0.09" stroke="#FB923C" stroke-opacity="0.35"/>
-  <text x="846" y="325" text-anchor="middle" class="c">REST</text>
-  <rect x="883" y="306" width="49" height="28" rx="8" fill="#FB923C" fill-opacity="0.09" stroke="#FB923C" stroke-opacity="0.35"/>
-  <text x="908" y="325" text-anchor="middle" class="c">JWT</text>
-  <rect x="940" y="306" width="91" height="28" rx="8" fill="#FB923C" fill-opacity="0.09" stroke="#FB923C" stroke-opacity="0.35"/>
-  <text x="986" y="325" text-anchor="middle" class="c">Webhooks</text>
-  <rect x="1039" y="306" width="100" height="28" rx="8" fill="#FB923C" fill-opacity="0.09" stroke="#FB923C" stroke-opacity="0.35"/>
-  <text x="1089" y="325" text-anchor="middle" class="c">Slack API</text>
-  <rect x="817" y="342" width="158" height="28" rx="8" fill="#FB923C" fill-opacity="0.09" stroke="#FB923C" stroke-opacity="0.35"/>
-  <text x="897" y="361" text-anchor="middle" class="c">Google Drive API</text>
+  <linearGradient id="g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FB923C" stop-opacity="0.18"/><stop offset="100%" stop-color="#FB923C" stop-opacity="0"/></linearGradient>
+  <rect x="28" y="624" width="1144" height="162" rx="18" fill="#0F1422"/>
+  <rect x="28" y="624" width="1144" height="76" rx="18" fill="url(#g6)"/>
+  <line x1="48" y1="700" x2="1152" y2="700" stroke="#FB923C" stroke-opacity="0.28"/>
+  <rect class="edge" style="animation-delay:2.4s" x="29.0" y="625" width="1142.0" height="160" rx="18" fill="none" stroke="#FB923C" stroke-width="2"/>
+  <rect x="50" y="641" width="46" height="42" rx="12" fill="#FB923C" fill-opacity="0.16" stroke="#FB923C" stroke-opacity="0.6"/>
+  <text x="73" y="668" text-anchor="middle" class="ico" fill="#FB923C">API</text>
+  <text x="112" y="671" class="h">APIs &amp; Integrations</text>
+  <circle class="dot" style="animation-delay:1.8s" cx="1142" cy="662" r="6" fill="#FB923C"/>
+  <text x="1126" y="668" text-anchor="end" class="n">5 tools</text>
+  <rect x="52" y="722" width="78" height="40" rx="10" fill="#FB923C" fill-opacity="0.1" stroke="#FB923C" stroke-opacity="0.4"/>
+  <text x="91" y="749" text-anchor="middle" class="c">REST</text>
+  <rect x="140" y="722" width="67" height="40" rx="10" fill="#FB923C" fill-opacity="0.1" stroke="#FB923C" stroke-opacity="0.4"/>
+  <text x="174" y="749" text-anchor="middle" class="c">JWT</text>
+  <rect x="217" y="722" width="125" height="40" rx="10" fill="#FB923C" fill-opacity="0.1" stroke="#FB923C" stroke-opacity="0.4"/>
+  <text x="280" y="749" text-anchor="middle" class="c">Webhooks</text>
+  <rect x="352" y="722" width="136" height="40" rx="10" fill="#FB923C" fill-opacity="0.1" stroke="#FB923C" stroke-opacity="0.4"/>
+  <text x="420" y="749" text-anchor="middle" class="c">Slack API</text>
+  <rect x="498" y="722" width="218" height="40" rx="10" fill="#FB923C" fill-opacity="0.1" stroke="#FB923C" stroke-opacity="0.4"/>
+  <text x="607" y="749" text-anchor="middle" class="c">Google Drive API</text>
   </g>
 </svg>
