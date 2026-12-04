@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=620&height=40&lines=Software+Engineer+at+Bit+and+Bytes;Python+%C2%B7+Django+%C2%B7+FastAPI;Building+LLM+and+RAG+applications;Reliable+APIs+for+real+products" alt="Typing animation of my roles" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=900&height=56&lines=Software+Engineer+at+Bit+and+Bytes;Python+%C2%B7+Django+%C2%B7+FastAPI;Building+LLM+and+RAG+applications;Reliable+APIs+for+real+products" alt="Typing animation of my roles" />
 </p>
 
 <p align="center">
