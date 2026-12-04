@@ -11,14 +11,6 @@
   I build reliable backends and practical AI features: APIs, data pipelines and LLM-powered tools that ship to production.
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/syeda-ghazia-hassan-956644318/"><img src="assets/btn-linkedin.svg" height="54" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:ghaziah053@gmail.com"><img src="assets/btn-email.svg" height="54" alt="Email ghaziah053@gmail.com" /></a>
-</p>
-
-<!-- Portfolio button: add a badge or button here once you have the URL -->
-
 ## About Me
 
 Software Engineer at **Bit & Bytes**, Lahore · BS Computer Science, FAST-NUCES.<br/>
