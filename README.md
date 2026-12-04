@@ -44,29 +44,6 @@ I build backends with Django and FastAPI, and AI features with LLMs and RAG.
   <img src="assets/card-gabbyshack.svg" width="100%" alt="GabbyShack" />
 </p>
 
-## Now
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>🛠️ Currently working on</b>
-      <ul>
-        <li>Client applications with Django, DRF and Flask</li>
-        <li>HireMind, an AI interview preparation platform</li>
-        <li>RAG pipelines and LLM-powered automation</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <b>📚 What I'm learning</b>
-      <ul>
-        <li>AI engineering and LLM application design</li>
-        <li>Advanced backend patterns and system design</li>
-        <li>Modern software architecture</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
 ## GitHub Analytics
 
 <p align="center">
@@ -91,15 +68,3 @@ I build backends with Django and FastAPI, and AI features with LLMs and RAG.
   <img src="https://raw.githubusercontent.com/ghaziah2115/ghaziah2115/output/snake-dark.svg" width="100%" alt="Contribution snake animation" />
 </p>
 -->
-
-## Let's Connect
-
-<p align="center">
-  Open to software engineering and AI engineering opportunities.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/syeda-ghazia-hassan-956644318/"><img src="assets/btn-linkedin.svg" height="54" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:ghaziah053@gmail.com"><img src="assets/btn-email.svg" height="54" alt="Email ghaziah053@gmail.com" /></a>
-</p>
