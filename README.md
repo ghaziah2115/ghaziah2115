@@ -12,15 +12,11 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/ghazia-hassan"><img src="https://img.shields.io/badge/LinkedIn-1A1F2E?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/syeda-ghazia-hassan-956644318/"><img src="https://img.shields.io/badge/LinkedIn-1A1F2E?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
   <a href="mailto:ghaziah053@gmail.com"><img src="https://img.shields.io/badge/Email-1A1F2E?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
   <a href="https://github.com/ghaziah2115"><img src="https://img.shields.io/badge/GitHub-1A1F2E?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub" /></a>
   <!-- Portfolio: replace YOUR-PORTFOLIO-URL and remove these comment markers -->
   <!-- <a href="YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-1A1F2E?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Portfolio" /></a> -->
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ghaziah2115&style=for-the-badge&color=8B5CF6&label=Profile+views" alt="Profile views" />
 </p>
 
 ## About Me
@@ -194,6 +190,6 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/ghazia-hassan"><img src="https://img.shields.io/badge/LinkedIn-1A1F2E?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/syeda-ghazia-hassan-956644318/"><img src="https://img.shields.io/badge/LinkedIn-1A1F2E?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
   <a href="mailto:ghaziah053@gmail.com"><img src="https://img.shields.io/badge/Email-1A1F2E?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
 </p>
