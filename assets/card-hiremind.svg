@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="HireMind">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0F1A"/><stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="210" rx="18"/></clipPath>
+    <style>
+      .title { font: 700 26px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F8FAFC; }
+      .desc { font: 400 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #94A3B8; }
+      .chip { font: 500 14px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .glow { animation: glow 4s ease-in-out infinite; }
+      @keyframes glow { 0%, 100% { stroke-opacity: 0.35; } 50% { stroke-opacity: 0.9; } }
+      .sweep { animation: sweep 7s ease-in-out infinite; }
+      @keyframes sweep { 0% { transform: translateX(-420px); } 60%, 100% { transform: translateX(1260px); } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="210" fill="url(#bg)"/>
+    <rect class="sweep" x="0" y="0" width="360" height="210" fill="url(#sheen)"/>
+    <rect x="0" y="0" width="5" height="210" fill="url(#edge)"/>
+  </g>
+  <rect class="glow" x="1" y="1" width="1198" height="208" rx="18" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <rect x="40" y="30" width="84" height="84" rx="18" fill="#0F172A" stroke="#1F2937"/>
+  <g transform="translate(82 72)">
+      <path d="M-24 -18 H24 A6 6 0 0 1 30 -12 V10 A6 6 0 0 1 24 16 H-6 L-16 26 V16 H-24 A6 6 0 0 1 -30 10 V-12 A6 6 0 0 1 -24 -18 Z" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="-12" cy="-1" r="3.5" fill="#A78BFA"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/></circle>
+      <circle cx="0" cy="-1" r="3.5" fill="#A78BFA"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" begin="0.25s" repeatCount="indefinite"/></circle>
+      <circle cx="12" cy="-1" r="3.5" fill="#A78BFA"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" begin="0.5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <text x="150" y="54" class="title">HireMind</text>
+  <rect x="844.6" y="30" width="123" height="28" rx="14" fill="#1E1B4B" stroke="#5B21B6"/><text x="906" y="49" text-anchor="middle" class="chip" fill="#C4B5FD">In progress</text>
+  <rect x="977" y="30" width="183" height="28" rx="14" fill="none" stroke="#94A3B8" stroke-opacity="0.6"/><text x="1069" y="49" text-anchor="middle" class="chip" fill="#94A3B8">Private repository</text>
+  <text x="150" y="94" class="desc">AI-powered interview preparation and hiring platform with resume parsing,</text><text x="150" y="120" class="desc">recruiter analytics and LLM-generated mock interviews.</text>
+  <rect x="150" y="150" width="123" height="28" rx="14" fill="#0F172A" stroke="#334155"/><text x="211" y="169" text-anchor="middle" class="chip" fill="#CBD5E1">Django REST</text>
+    <rect x="282.6" y="150" width="71" height="28" rx="14" fill="#0F172A" stroke="#334155"/><text x="318" y="169" text-anchor="middle" class="chip" fill="#CBD5E1">React</text>
+    <rect x="363.6" y="150" width="114" height="28" rx="14" fill="#0F172A" stroke="#334155"/><text x="421" y="169" text-anchor="middle" class="chip" fill="#CBD5E1">PostgreSQL</text>
+    <rect x="487.6" y="150" width="80" height="28" rx="14" fill="#0F172A" stroke="#334155"/><text x="527" y="169" text-anchor="middle" class="chip" fill="#CBD5E1">Ollama</text>
+    <rect x="577.2" y="150" width="54" height="28" rx="14" fill="#0F172A" stroke="#334155"/><text x="604" y="169" text-anchor="middle" class="chip" fill="#CBD5E1">RAG</text>
+    <rect x="641.0" y="150" width="97" height="28" rx="14" fill="#0F172A" stroke="#334155"/><text x="689" y="169" text-anchor="middle" class="chip" fill="#CBD5E1">ChromaDB</text>
+</svg>
