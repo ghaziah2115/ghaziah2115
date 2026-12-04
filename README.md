@@ -1,5 +1,5 @@
 <!-- Animated wave header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=Ghazia%20Hassan&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Python%20%26%20AI&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=Ghazia%20Hassan&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Python%20and%20AI&descAlignY=58&descSize=18" />
 
 <!-- Typing animation -->
 <p align="center">
@@ -38,16 +38,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ghaziah2115&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghaziah2115&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=ghaziah2115&theme=tokyonight&hide_border=true&border_radius=12" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ghaziah2115&theme=tokyo-night&hide_border=true&area=true&radius=12" />
 </p>
 
 ---
