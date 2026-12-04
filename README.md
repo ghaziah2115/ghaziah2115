@@ -60,3 +60,16 @@ I build backends with Django and FastAPI, and AI features with LLMs and RAG.
   <img src="https://raw.githubusercontent.com/ghaziah2115/ghaziah2115/output/snake-dark.svg" width="100%" alt="Contribution snake animation" />
 </p>
 -->
+
+## Connect With Me
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/connect-company.svg" width="100%" alt="Works at Bit and Bytes" /></td>
+    <td width="50%"><img src="assets/connect-location.svg" width="100%" alt="Based in Lahore, Pakistan" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="mailto:ghaziah053@gmail.com"><img src="assets/connect-email.svg" width="100%" alt="Email ghaziah053@gmail.com" /></a></td>
+    <td width="50%"><a href="https://www.linkedin.com/in/syeda-ghazia-hassan-956644318/"><img src="assets/connect-linkedin.svg" width="100%" alt="LinkedIn in/syeda-ghazia-hassan-956644318" /></a></td>
+  </tr>
+</table>
